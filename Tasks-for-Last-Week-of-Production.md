@@ -1,0 +1,5 @@
+- Integrate User Interface with program functions  
+- Write up design report  
+- Run project against provided test suite  
+- Handle user inputs
+- Finish all controllers
